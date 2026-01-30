@@ -14,7 +14,7 @@ export default function App() {
       {({ signOut, user }) => (
         <div className="App">
           <header className="App-header">
-            <h1>!Bienvenido al Quiz, {user?.username}</h1>
+            <h1>Bienvenido al Quiz, {user?.username}</h1>
             <button onClick={signOut} className="signout-btn">Cerrar Sesión</button>
           </header>
           <main>
